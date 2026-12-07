@@ -53,7 +53,7 @@
       Unity may process account information such as your Unity Player Account identifier and email address as part of
       the sign-in flow.
     </p>
-    <p>The initial iOS release does not offer account linking or cross-device recovery. It uses automatically created guest accounts for online services. Existing linked beta accounts may retain their saved session.</p>
+    <p>The game uses automatically created guest accounts for online services. In versions with account linking, you can optionally protect your game profile using Unity Player Accounts or Sign in with Apple on supported Apple devices. Apple sign-in provides an app-specific identifier; the game does not request your Apple name or email address.</p>
 
     <h2>How We Use Information</h2>
     <p>
@@ -121,8 +121,8 @@
 
     <h2>Your Choices</h2>
     <p>
-      You can play without linking a Unity Player Account, but local save data may be lost if the app is deleted.
-      You can sign out from the profile screen. The Options screen lets you review or change your advertising choice,
+      You can play without linking a sign-in, but a guest profile may be lost if the app is deleted or replaced.
+      Linked players can sign out from the profile screen. Loading a different profile does not merge progress; an unlinked guest cannot recover its previous save after accepting that switch. The Options screen lets you review or change your advertising choice,
       open this policy, and report an inappropriate or age-inappropriate ad. You may also request data access or deletion
       using the contact details below.
     </p>
@@ -131,7 +131,7 @@
     <p>
       In a version that includes Delete Game Account, you can request permanent deletion from Profile by selecting
       Delete Game Account, typing DELETE, and confirming. This applies to automatically created guest accounts as
-      well as game accounts linked to Unity Player Accounts. The game removes its account-specific Cloud Save data
+      well as game accounts linked to Unity Player Accounts or Sign in with Apple. The game removes its account-specific Cloud Save data
       and live leaderboard scores before deleting its Unity Authentication identity, and removes the corresponding
       local game saves. An internet connection is required, and an interrupted request can be retried from Profile.
     </p>
@@ -142,6 +142,13 @@
       Account or automatically erase data held independently by advertising providers. Use the advertising privacy
       choices or contact us for help with those requests. If this action is unavailable in your installed version,
       you can contact us to request deletion of your game data.
+    </p>
+
+    <p>
+      For Apple-linked profiles, deletion asks you to confirm Apple authorization so the server can revoke the game’s
+      access. The temporary authorization code and identity token are used for this request and are not stored in game saves.
+      If Apple authorization is unavailable, you can explicitly choose to delete your game data and remove the game’s Apple
+      access yourself in Settings, your Apple Account, Sign in with Apple, Pixels Under Par. This does not delete your Apple Account.
     </p>
 
     <h2>Contact</h2>
